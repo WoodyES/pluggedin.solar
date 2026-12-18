@@ -11,6 +11,19 @@
 import { writeFileSync, readFileSync, mkdirSync } from "fs";
 import { join, dirname } from "path";
 import { fileURLToPath } from "url";
+import { spawnSync } from "child_process";
+
+// Node's built-in fetch ignores HTTP(S)_PROXY unless NODE_USE_ENV_PROXY=1 is
+// set *before* the process starts — setting it at runtime is too late. This
+// sandbox's outbound network only exists through that proxy, so re-exec with
+// the flag set rather than requiring every caller to remember it.
+if (process.env.NODE_USE_ENV_PROXY !== "1") {
+  const result = spawnSync(process.execPath, [fileURLToPath(import.meta.url)], {
+    stdio: "inherit",
+    env: { ...process.env, NODE_USE_ENV_PROXY: "1" },
+  });
+  process.exit(result.status ?? 1);
+}
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, "..");
