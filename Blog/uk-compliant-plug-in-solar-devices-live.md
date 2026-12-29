@@ -28,7 +28,7 @@ This table is regenerated daily from the ENA API. Sorted newest-first by publish
 
 <!-- devices-auto-start -->
 
-**Last synced from the ENA Connect Direct registry: 2026-12-28**
+**Last synced from the ENA Connect Direct registry: 2026-12-29**
 **Total compliant plug-in solar devices: 206**
 
 | System Ref | Published | Manufacturer | Model | Capacity | G98 |
