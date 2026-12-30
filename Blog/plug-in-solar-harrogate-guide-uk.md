@@ -17,7 +17,7 @@ The good news: since [plug-in solar became legal across the UK on 27 August 2026
 
 Harrogate has several conservation areas — the town centre, Duchy Estate, Kimberley, Bilton and others — where permitted development rights are sometimes restricted for anything visible from the street. Plug-in solar kits are freestanding or balcony-mounted rather than roof-fixed, which generally keeps them outside the planning rules that apply to traditional solar panel installations, but it's still worth a quick check if your property is in a conservation area or individually listed.
 
-We've covered this in detail for the wider UK market: see our guides to [plug-in solar in conservation areas](/blog/plug-in-solar-conservation-areas-uk) and [listed buildings](/blog/plug-in-solar-listed-buildings-uk). The short version for Harrogate: a free-standing ground or garden-mounted unit tucked behind a wall or hedge is very low-risk, while anything fixed to the front elevation of a listed townhouse near the Stray is worth a call to Harborough Borough Council's planning team first.
+We've covered this in detail for the wider UK market: see our guides to [plug-in solar in conservation areas](/blog/plug-in-solar-conservation-areas-uk) and [listed buildings](/blog/plug-in-solar-listed-buildings-uk). The short version for Harrogate: a free-standing ground or garden-mounted unit tucked behind a wall or hedge is very low-risk, while anything fixed to the front elevation of a listed townhouse near the Stray is worth a call to North Yorkshire Council's planning team first.
 
 ## Yorkshire Weather and Generation
 
